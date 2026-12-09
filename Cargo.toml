@@ -1,0 +1,9 @@
+[package]
+name = "nyt_spelling_bee_solver"
+version = "0.2.0"
+edition = "2024"
+
+[dependencies]
+itertools = "0.15.0"
+rayon = "1.12.0"
+tabled = "0.22.0"
